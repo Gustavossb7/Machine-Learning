@@ -16,10 +16,10 @@ x = base[x_features]
 y = base.Survived
 x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2, random_state=42)
 
-model2 = LogisticRegression(random_state=16)
+model = LogisticRegression(random_state=16)
 
-model2.fit(x_train, y_train)
-y_pred= model2.predict(x_test)
+model.fit(x_train, y_train)
+y_pred= model.predict(x_test)
 
 acuracia = accuracy_score(y_pred,y_test)
 print(f"Accuracia regressão logistica: {acuracia * 100:.2f}%")
